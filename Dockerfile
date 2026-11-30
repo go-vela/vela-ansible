@@ -5,7 +5,7 @@
 ##    docker build --no-cache -t vela-ansible:local .    ##
 #########################################################
 
-FROM alpine:3.23.3@sha256:25109184c71bdad752c8312a8623239686a9a2071e8825f20acb8f2198c3f659
+FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 
 ENV ANSIBLE_VERSION=11.2.0
 
